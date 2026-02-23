@@ -1,0 +1,57 @@
+.demoCard {
+  background-color: white;
+  padding: 1.5rem;
+  max-width: 24rem;
+  width: 100%;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.avatar {
+  width: 6rem;
+  height: 6rem;
+  border-radius: 9999px;
+  background-color: #e5e7eb;
+  margin-bottom: 1rem;
+}
+
+.name {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.role {
+  color: #4b5563;
+  margin-bottom: 1rem;
+}
+
+.button {
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.followButton {
+  background-color: #6366f1;
+  color: white;
+  border: none;
+}
+
+.followButton:hover {
+  background-color: #4f46e5;
+}
+
+.messageButton {
+  border: 1px solid #6366f1;
+  color: #6366f1;
+  background-color: white;
+}
+
+.messageButton:hover {
+  background-color: #eef2ff;
+}
